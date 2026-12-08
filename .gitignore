@@ -1,0 +1,17 @@
+# dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# environment variables
+.env*
+
+# logs
+*.log
+npm-debug.log*
+
+# OS and editor files
+.DS_Store
+.vscode/
