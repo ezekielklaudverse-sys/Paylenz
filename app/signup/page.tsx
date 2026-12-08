@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowRight, Sparkles } from "lucide-react";
 import { BrandLogo } from "../../components/BrandLogo";
 
+/** SignupPage: Renders the Paylenz account creation form and promotional panel. */
 export default function SignupPage() {
   return (
     <main className="grid min-h-screen bg-[#f4f7fb] lg:grid-cols-[1fr_440px]">

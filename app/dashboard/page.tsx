@@ -1,7 +1,6 @@
-"use client";
-
 import SimplePaylenzDashboard from "../../components/SimplePaylenzDashboard";
 
-export default function Home() {
+/** DashboardRoute: Renders the active Paylenz dashboard experience. */
+export default function DashboardRoute() {
   return <SimplePaylenzDashboard />;
 }

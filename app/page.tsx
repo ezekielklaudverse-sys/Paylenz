@@ -44,6 +44,7 @@ const faqs = [
   ["Can I connect a bank account?", "Bank connections are coming soon. For now, statement uploads let you get a complete view in just a few seconds."],
 ];
 
+/** HomePage: Public Paylenz landing page with navigation, feature steps, and FAQs. */
 export default function HomePage() {
   return (
     <main className="min-h-screen overflow-hidden bg-[#fffdf7] text-[#102d46]">

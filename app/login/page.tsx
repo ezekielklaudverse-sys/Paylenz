@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowRight, LockKeyhole } from "lucide-react";
 import { BrandLogo } from "../../components/BrandLogo";
 
+/** LoginPage: Renders the Paylenz login form and authentication layout. */
 export default function LoginPage() {
   return (
     <main className="grid min-h-screen bg-[#f4f7fb] lg:grid-cols-[1fr_440px]">

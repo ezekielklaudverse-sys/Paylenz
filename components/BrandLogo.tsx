@@ -1,9 +1,19 @@
+/**
+ * Props used to customize the Paylenz Z slash brand mark.
+ */
 type BrandLogoProps = {
+  /** Tailwind classes for the square containing the Z slash mark. */
   markClassName?: string;
+  /** Tailwind classes for the visible Paylenz wordmark. */
   wordmarkClassName?: string;
+  /** Tailwind classes controlling the yellow slash color. */
   slashClassName?: string;
 };
 
+/**
+ * Renders the reusable Paylenz logo: a Z letter crossed by a yellow slash.
+ * @param props - Optional mark, wordmark, and slash style overrides.
+ */
 export function BrandLogo({
   markClassName = "h-11 w-11 text-[34px] text-[#2563eb]",
   wordmarkClassName = "text-[22px]",

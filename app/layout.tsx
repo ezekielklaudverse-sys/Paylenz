@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   description: "AI-powered expense and financial intelligence",
 };
 
+/** RootLayout: Provides global styles, document metadata, and shared HTML structure. */
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en">

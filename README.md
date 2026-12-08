@@ -84,3 +84,8 @@ The application uses a multi-stage Docker build and Next.js standalone output:
 ## Repository
 
 https://github.com/ezekielklaudverse-sys/Paylenz
+
+## Documentation
+
+- [Application Architecture and Function Reference](docs/ARCHITECTURE.md)
+- [Docker Compose Guide](docker-compose.yml)

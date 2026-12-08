@@ -22,6 +22,10 @@ const categories = [
   { name: "Lifestyle", amount: "$284", color: "#f1c95b", width: "12%" },
 ];
 
+/**
+ * PaylenzDashboard: Simplified, responsive financial dashboard.
+ * Manages section navigation, reporting periods, mobile navigation, and statement uploads.
+ */
 export default function SimplePaylenzDashboard() {
   const [active, setActive] = useState("Overview");
   const [period, setPeriod] = useState("This month");
@@ -39,6 +43,7 @@ export default function SimplePaylenzDashboard() {
     [TrendingUp, "Insights"],
   ] as const;
 
+  /** Simulates statement processing and marks the selected upload complete. */
   const processFile = () => {
     if (!selectedFile) return;
     setUploading(true);
@@ -48,6 +53,7 @@ export default function SimplePaylenzDashboard() {
     }, 800);
   };
 
+  /** Resets all statement upload state and closes the upload modal. */
   const closeUpload = () => {
     setUploadOpen(false);
     setSelectedFile(null);
@@ -55,6 +61,7 @@ export default function SimplePaylenzDashboard() {
     setUploaded(false);
   };
 
+  /** Changes the active dashboard section and closes the mobile navigation. */
   const selectSection = (name: string) => {
     setActive(name);
     setMobileNav(false);
